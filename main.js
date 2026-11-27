@@ -118,7 +118,7 @@ submitResume.addEventListener("click", async () => {
         formData.append("resume", selectedResume);
 
         const response = await fetch(
-            "http://localhost:5000/api/analyze",
+            "http:resumerank-ai-addh.onrender.com/api/analyze",
             {
                 method: "POST",
                 body: formData
