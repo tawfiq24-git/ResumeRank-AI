@@ -1,0 +1,196 @@
+
+.platform-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.platform-logo {
+    color: #2563eb;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.platform-container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 5%;
+}
+
+.platform-hero {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.platform-hero h1 {
+    font-size: 36px;
+    color: #111827;
+    margin: 12px 0;
+}
+
+.platform-hero p {
+    color: #6b7280;
+}
+
+.platform-controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.platform-controls input,
+.platform-controls select {
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+.platform-controls input {
+    flex: 1;
+}
+
+.platform-controls select {
+    min-width: 180px;
+}
+
+.platform-count {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.platform-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.platform-card {
+    background: white;
+    padding: 23px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.platform-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.platform-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.platform-card h2 {
+    color: #111827;
+    font-size: 22px;
+    margin: 0;
+}
+
+.platform-tag {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.platform-description {
+    color: #6b7280;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+.platform-details {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 14px;
+}
+
+.platform-details p {
+    font-size: 14px;
+    color: #374151;
+    margin: 9px 0;
+}
+
+.platform-details strong {
+    color: #111827;
+}
+
+.platform-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.plan-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #15803d;
+}
+
+.visit-platform {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.visit-platform:hover {
+    background: #1d4ed8;
+}
+
+.no-results {
+    grid-column: 1 / -1;
+    padding: 40px;
+    text-align: center;
+    color: #6b7280;
+}
+
+.platform-disclaimer {
+    margin-top: 30px;
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-controls {
+        flex-direction: column;
+    }
+
+    .platform-controls select {
+        width: 100%;
+    }
+
+    .platform-hero h1 {
+        font-size: 27px;
+    }
+}

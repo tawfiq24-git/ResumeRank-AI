@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Platform Rankings | ResumeRank AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="platforms.css">
+</head>
+<body>
+
+<header class="platform-header">
+    <a href="index.html" class="platform-logo">ResumeRank AI</a>
+    <a href="index.html" class="back-link">← Back to Home</a>
+</header>
+
+<main class="platform-container">
+
+    <section class="platform-hero">
+        <span class="eyebrow">RESUME PLATFORM DIRECTORY</span>
+        <h1>Find the Right Resume Builder</h1>
+        <p>Explore and compare popular resume-building platforms.</p>
+    </section>
+
+    <section class="platform-controls">
+        <input type="search" id="searchPlatform"
+            placeholder="Search platforms...">
+
+        <select id="freeFilter">
+            <option value="all">All plans</option>
+            <option value="free">Free PDF export</option>
+            <option value="open">Open source</option>
+        </select>
+    </section>
+
+    <div class="platform-count" id="platformCount"></div>
+
+    <section class="platform-grid" id="platformGrid"></section>
+
+    <p class="platform-disclaimer">
+        Platform information is based on publicly available official
+        information. Features and plan limits may change. Always verify
+        details on the platform's website before purchasing.
+    </p>
+
+</main>
+
+<script src="platforms.js"></script>
+</body>
+</html>

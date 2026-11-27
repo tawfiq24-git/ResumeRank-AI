@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder | ResumeRank AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="builder.css">
+</head>
+<body>
+
+<header class="builder-header">
+    <a href="index.html" class="logo">ResumeRank AI</a>
+    <a href="index.html" class="back-link">← Back to Home</a>
+</header>
+
+<main class="builder-container">
+
+    <section class="builder-heading">
+        <h1>AI Resume Builder</h1>
+        <p>Create a professional resume with a clean, modern layout.</p>
+    </section>
+
+    <section class="builder-workspace">
+
+        <div class="resume-form">
+            <h2>Enter Your Information</h2>
+
+            <form id="resumeForm">
+
+                <h3>Personal Information</h3>
+                <input id="fullName" placeholder="Full Name">
+                <input id="jobTitle" placeholder="Professional Title">
+                <input id="email" type="email" placeholder="Email Address">
+                <input id="phone" placeholder="Phone Number">
+                <input id="location" placeholder="Location">
+                <input id="linkedin" placeholder="LinkedIn Profile URL">
+
+                <h3>Professional Summary</h3>
+                <textarea id="summary"
+                    placeholder="Write your professional summary..."></textarea>
+
+                <h3>Skills</h3>
+                <textarea id="skills"
+                    placeholder="Enter skills, one per line..."></textarea>
+
+                <h3>Work Experience</h3>
+                <textarea id="experience"
+                    placeholder="Job Title | Company | Location | Duration&#10;Describe your responsibilities and achievements, one per line.&#10;&#10;Separate different jobs with a blank line."></textarea>
+
+                <h3>Education</h3>
+                <textarea id="education"
+                    placeholder="Degree / Course | Year&#10;College / University&#10;&#10;Separate different qualifications with a blank line."></textarea>
+
+                <h3>Certifications and Training</h3>
+                <textarea id="certifications"
+                    placeholder="Enter certifications, one per line..."></textarea>
+
+                <h3>Achievements</h3>
+                <textarea id="achievements"
+                    placeholder="Enter achievements, one per line..."></textarea>
+
+                <button type="button" id="generateResume">
+                    Generate Resume Preview
+                </button>
+
+            </form>
+        </div>
+
+        <div class="resume-preview-container">
+
+            <div class="preview-heading">
+                <h2>Resume Preview</h2>
+                <button type="button" id="downloadPDF">Download PDF</button>
+            </div>
+
+            <div id="resumePreview" class="resume-preview">
+
+                <header class="resume-header">
+                    <h1 id="previewName">Your Name</h1>
+                    <h2 id="previewJobTitle">Professional Title</h2>
+                    <div id="previewContact" class="resume-contact">
+                        Email | Phone | Location
+                    </div>
+                </header>
+
+                <section class="resume-section">
+                    <h3>Summary</h3>
+                    <div id="previewSummary">Your professional summary will appear here.</div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Skills</h3>
+                    <div id="previewSkills">Your skills will appear here.</div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Work Experience</h3>
+                    <div id="previewExperience">Your work experience will appear here.</div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Education</h3>
+                    <div id="previewEducation">Your education will appear here.</div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Certifications and Training</h3>
+                    <div id="previewCertifications">Your certifications will appear here.</div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Achievements</h3>
+                    <div id="previewAchievements">Your achievements will appear here.</div>
+                </section>
+
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<script src="builder.js"></script>
+</body>
+</html>

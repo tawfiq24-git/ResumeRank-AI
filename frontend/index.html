@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeRank AI | Resume Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                ResumeRank<span>AI</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <button class="nav-button">
+                Get Started
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="tagline">
+                    YOUR CAREER STARTS WITH A BETTER RESUME
+                </p>
+
+                <h1>
+                    Make Your Resume
+                    <span>Stand Out.</span>
+                </h1>
+
+                <p class="description">
+                    Analyze your resume, discover your strengths,
+                    identify weaknesses and build a professional
+                    resume with intelligent recommendations.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-button" id="analyzeBtn">
+                        Analyze My Resume
+                    </button>
+
+                    <button class="secondary-button">
+                        Explore Features
+                    </button>
+                </div>
+
+                <p class="trust-text">
+                    Smart Resume Analysis · Personalized Feedback
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="features" id="features">
+             <div class="section-heading">
+
+        <p class="section-tag">OUR FEATURES</p>
+
+        <h2>Everything You Need to Build a Better Resume</h2>
+
+        <p>
+            One platform to analyze, improve and create your resume.
+        </p>
+
+    </div>
+
+    <div class="feature-container">
+
+        <!-- Feature 1 -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">📄</div>
+
+            <h3>Resume Analyzer</h3>
+
+            <p>
+                Upload your resume and get a detailed
+                evaluation of its overall quality.
+            </p>
+
+            <a href="#">Explore Feature →</a>
+
+        </div>
+
+        
+
+       
+
+        <!-- Feature 3 -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">✨</div>
+
+            <h3>AI Resume Builder</h3>
+
+            <p>
+                Create a professional resume using
+                customizable resume templates.
+            </p>
+
+            <a href="builder.html" class="feature-btn">Explore Feature →</a>
+
+        </div>
+
+        <!-- Feature 4 -->
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🏆</div>
+
+            <h3>Resume Platform Rankings</h3>
+
+            <p>
+                Discover the best resume-building
+                platforms based on your requirements.
+            </p>
+
+            <a href="platforms.html">Explore Feature →</a>
+
+        </div>
+
+    </div>
+
+           
+
+        </section>
+
+<section class="score-preview" id="about">
+
+    <div class="score-content">
+        <p class="section-tag">SMART RESUME ANALYSIS</p>
+
+        <h2>Know Your Resume Strength Before You Apply</h2>
+
+        <p>
+            Get a detailed resume evaluation with scores,
+            identify weaknesses and discover ways to improve
+            your professional profile.
+        </p>
+
+        <ul class="score-benefits">
+            <li>✓ Resume quality evaluation</li>
+            <li>✓ ATS compatibility analysis</li>
+            <li>✓ Personalized AI suggestions</li>
+            <li>✓ Actionable improvement tips</li>
+        </ul>
+    </div>
+
+    <div class="score-card">
+
+        <div class="score-header">
+            <h3>Resume Analysis</h3>
+            <span>Sample Report</span>
+        </div>
+
+        <div class="score-circle">
+            <div>
+                <strong>72</strong>
+                <small>/100</small>
+            </div>
+        </div>
+
+        <h3 class="score-status">Good Foundation!</h3>
+
+        <p class="score-description">
+            Your resume has potential. A few improvements
+            can make it stronger.
+        </p>
+
+        <div class="score-details">
+            <div>
+                <span>Skills</span>
+                <strong>85%</strong>
+            </div>
+            <div>
+                <span>Experience</span>
+                <strong>65%</strong>
+            </div>
+            <div>
+                <span>Formatting</span>
+                <strong>75%</strong>
+            </div>
+            <div>
+                <span>ATS Compatibility</span>
+                <strong>45%</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESUME UPLOAD MODAL -->
+
+<div class="upload-overlay" id="uploadModal">
+
+    <div class="upload-box">
+
+        <button class="close-modal" id="closeModal">
+            &times;
+        </button>
+
+        <h2>Analyze Your Resume</h2>
+
+        <p>
+            Upload your existing resume to receive
+            your personalized evaluation.
+        </p>
+
+        <label for="resumeFile" class="upload-area">
+
+            <div class="upload-icon">📄</div>
+
+            <h3>Choose your resume</h3>
+
+            <p>PDF or DOCX files only</p>
+
+            <span>Browse Files</span>
+
+        </label>
+
+        <input
+            type="file"
+            id="resumeFile"
+            accept=".pdf,.docx"
+            hidden
+        >
+
+        <p id="fileName" class="file-name">
+            No file selected
+        </p>
+
+        <button
+            class="primary-button upload-submit"
+            id="submitResume"
+            disabled
+        >
+            Continue to Analysis
+        </button>
+
+        <p id="uploadMessage" class="upload-message"></p>
+
+    </div>
+
+</div>
+<!-- RESUME ANALYSIS RESULTS -->
+
+<section id="analysisResults" class="analysis-results" hidden>
+
+    <div class="results-header">
+        <span class="results-tag">AI RESUME REPORT</span>
+        <h2>Your Resume Analysis</h2>
+        <p id="resultSummary"></p>
+    </div>
+
+    <div class="results-overview">
+
+        <div class="score-card">
+            <div class="score-circle" id="scoreCircle">
+                <div>
+                    <strong id="overallScore">0</strong>
+                    <span>/100</span>
+                </div>
+            </div>
+            <h3 id="rating">Resume Score</h3>
+            <p>Overall Resume Strength</p>
+        </div>
+
+        <div class="category-card">
+            <h3>Performance Breakdown</h3>
+            <div id="categoryScores"></div>
+        </div>
+
+    </div>
+
+    <div class="feedback-grid">
+
+        <div class="feedback-card">
+            <h3>✓ Strengths</h3>
+            <ul id="strengthList"></ul>
+        </div>
+
+        <div class="feedback-card">
+            <h3>↗ Areas to Improve</h3>
+            <ul id="improvementList"></ul>
+        </div>
+
+        <div class="feedback-card">
+            <h3>Missing Sections</h3>
+            <ul id="missingList"></ul>
+        </div>
+
+        <div class="feedback-card">
+            <h3>Recommended Skills</h3>
+            <ul id="recommendedList"></ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
