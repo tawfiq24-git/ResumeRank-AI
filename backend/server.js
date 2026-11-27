@@ -386,44 +386,19 @@ User's original content:
 ${text}
 `;
 
-        const geminiResponse = await fetch(
-            "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                    "x-goog-api-key": process.env.GEMINI_API_KEY
-                },
-                body: JSON.stringify({
-                    contents: [
-                        {
-                            parts: [{ text: prompt }]
-                        }
-                    ],
-                    generationConfig: {
-                        temperature: 0.3,
-                        maxOutputTokens: 1200
-                    }
-                })
-            }
-        );
+        const improvedText = await generateWithFallback(prompt);
 
-        const result = await geminiResponse.json();
+if (!improvedText) {
+    return res.status(502).json({
+        success: false,
+        error: "Gemini returned an empty response. Try again."
+    });
+}
 
-        if (!geminiResponse.ok) {
-            console.error("Gemini API error:", result);
-
-            return res.status(502).json({
-                success: false,
-                error: result.error?.message || "Gemini request failed."
-            });
-        }
-
-        const improvedText =
-            result.candidates?.[0]?.content?.parts
-                ?.map(part => part.text || "")
-                .join("")
-                .trim();
+res.json({
+    success: true,
+    improvedText: improvedText.trim()
+});
 
         if (!improvedText) {
             return res.status(502).json({
