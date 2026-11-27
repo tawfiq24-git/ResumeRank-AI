@@ -163,7 +163,7 @@ aiSections.forEach(section => {
         button.textContent = "Improving...";
 
         try {
-            const response = await fetch("http://localhost:5000/api/improve", {
+            const response = await fetch("http://resumerank-ai-addh.onrender.com/api/improve", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
